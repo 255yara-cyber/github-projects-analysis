@@ -1,7 +1,7 @@
 name,owner,language,stars,forks,watchers,open_issues,created_date,updated_date,license
 tensorflow,tensorflow,C++,197212,76090,197212,2911,2015-11-07,2026-08-22,Apache License 2.0
-transformers,huggingface,Python,164323,34317,164323,2388,2018-10-29,2026-08-22,Apache License 2.0
-ML-For-Beginners,microsoft,Jupyter Notebook,89664,22027,89664,14,2021-03-03,2026-08-22,MIT License
+transformers,huggingface,Python,164325,34317,164325,2388,2018-10-29,2026-08-22,Apache License 2.0
+ML-For-Beginners,microsoft,Jupyter Notebook,89664,22028,89664,14,2021-03-03,2026-08-22,MIT License
 funNLP,fighting41love,Python,82592,15271,82592,52,2018-08-21,2026-08-22,None
 awesome-machine-learning,josephmisiti,Python,74105,15616,74105,26,2014-07-15,2026-08-22,Other
 scikit-learn,scikit-learn,Python,67006,27299,67006,2124,2010-08-17,2026-08-22,"BSD 3-Clause ""New"" or ""Revised"" License"
@@ -33,7 +33,7 @@ ML-NLP,NLP-LOVE,Jupyter Notebook,17796,4627,17796,36,2019-07-05,2026-08-21,None
 brpc,apache,C++,17592,4135,17592,463,2017-09-04,2026-08-22,Apache License 2.0
 ML-YouTube-Courses,dair-ai,Unknown,17381,2126,17381,21,2021-06-25,2026-08-22,Creative Commons Zero v1.0 Universal
 numpy-ml,ddbourgin,Python,16333,3743,16333,47,2019-04-06,2026-08-21,GNU General Public License v3.0
-transformers.js,huggingface,JavaScript,16264,1181,16264,276,2023-02-13,2026-08-22,Apache License 2.0
+transformers.js,huggingface,JavaScript,16264,1181,16264,277,2023-02-13,2026-08-22,Apache License 2.0
 mml-book.github.io,mml-book,Jupyter Notebook,15911,2847,15911,197,2017-12-08,2026-08-22,None
 kubeflow,kubeflow,Unknown,15825,2692,15825,0,2017-11-30,2026-08-21,Apache License 2.0
 cheatsheets-ai,kailashahirwar,Unknown,15427,3372,15427,12,2017-05-24,2026-08-21,MIT License
@@ -47,7 +47,7 @@ nni,microsoft,Python,14363,1851,14363,415,2018-06-01,2026-08-20,MIT License
 mit-deep-learning-book-pdf,janishar,Java,14204,2909,14204,12,2017-04-07,2026-08-22,None
 ivy,unifyai,Python,14171,5461,14171,985,2021-01-19,2026-08-20,Other
 machine-learning-zoomcamp,DataTalksClub,Jupyter Notebook,13976,3098,13976,3,2020-04-17,2026-08-22,None
-handson-ml3,ageron,Jupyter Notebook,13967,5258,13967,107,2022-02-19,2026-08-22,Apache License 2.0
+handson-ml3,ageron,Jupyter Notebook,13968,5258,13968,107,2022-02-19,2026-08-22,Apache License 2.0
 tvm,apache,Python,13676,3958,13676,236,2016-10-12,2026-08-22,Apache License 2.0
 Ai-Learn,tangyudi,Unknown,13275,2673,13275,20,2020-01-28,2026-08-21,None
 deep-learning-drizzle,kmario23,HTML,12931,2988,12931,5,2018-11-26,2026-08-22,None
