@@ -1,0 +1,101 @@
+name,owner,stars,forks,language,open_issues,created_at
+tensorflow,tensorflow,197212,76090,C++,2911,2015-11-07
+transformers,huggingface,164325,34317,Python,2388,2018-10-29
+ML-For-Beginners,microsoft,89664,22028,Jupyter Notebook,14,2021-03-03
+funNLP,fighting41love,82592,15271,Python,52,2018-08-21
+awesome-machine-learning,josephmisiti,74105,15616,Python,26,2014-07-15
+scikit-learn,scikit-learn,67006,27299,Python,2124,2010-08-17
+gradio,gradio-app,43401,3578,Python,172,2018-12-19
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code,ashishpatel26,36444,7453,Unknown,68,2021-01-02
+C-Plus-Plus,TheAlgorithms,34591,7851,C++,29,2016-07-16
+netron,lutzroeder,33383,3173,JavaScript,18,2010-12-26
+ML-From-Scratch,eriklindernoren,32503,5432,Python,77,2017-02-05
+applied-ml,eugeneyan,30071,3991,Unknown,8,2020-07-04
+machine-learning-for-software-engineers,ZuzooVn,28866,6146,Unknown,32,2016-10-09
+linkedin-skill-assessments-quizzes,Ebazhanov,28804,12906,Python,21,2019-07-13
+cs249r_book,harvard-edge,27974,3534,Python,26,2023-09-06
+shap,shap,25695,3744,Jupyter Notebook,1010,2016-11-22
+homemade-machine-learning,trekhleb,24772,4194,Jupyter Notebook,30,2018-11-01
+Paddle,PaddlePaddle,24058,6015,C++,1505,2016-08-15
+best-of-ml-python,lukasmasuch,23727,3146,Unknown,54,2020-11-29
+C,TheAlgorithms,22332,4769,C,18,2016-07-16
+onnx,onnx,21343,4007,Python,283,2017-09-07
+rasa,RasaHQ,21301,4918,Python,153,2016-10-14
+video2x,k4yt3x,21013,1823,C++,130,2018-02-24
+awesome-production-machine-learning,EthicalML,20858,2590,Unknown,31,2018-08-15
+machine-learning-for-trading,stefan-jansen,20572,5547,Jupyter Notebook,2,2018-05-09
+stanford-cs-229-machine-learning,afshinea,20142,4250,Unknown,20,2018-08-04
+ml-agents,Unity-Technologies,19645,4484,C#,20,2017-09-08
+LightGBM,lightgbm-org,18707,4056,C++,512,2016-08-05
+ml-engineering,stas00,18684,1203,Python,3,2020-09-02
+Machine-Learning-Tutorials,ujjwalkarn,18129,3969,Unknown,47,2015-09-12
+ML-NLP,NLP-LOVE,17796,4627,Jupyter Notebook,36,2019-07-05
+brpc,apache,17592,4135,C++,463,2017-09-04
+ML-YouTube-Courses,dair-ai,17381,2126,Unknown,21,2021-06-25
+numpy-ml,ddbourgin,16333,3743,Python,47,2019-04-06
+transformers.js,huggingface,16264,1181,JavaScript,277,2023-02-13
+mml-book.github.io,mml-book,15911,2847,Jupyter Notebook,197,2017-12-08
+kubeflow,kubeflow,15825,2692,Unknown,0,2017-11-30
+cheatsheets-ai,kailashahirwar,15427,3372,Unknown,12,2017-05-24
+ggml,ggml-org,15215,1787,C++,352,2022-09-18
+Qix,ty4z2008,15190,4575,Unknown,0,2014-04-20
+imgaug,aleju,14739,2450,Python,311,2015-07-10
+bullet3,bulletphysics,14685,3088,C++,423,2011-04-12
+ChatterBot,gunthercox,14509,4420,Python,72,2014-09-28
+dlib,davisking,14433,3442,C++,38,2014-01-29
+nni,microsoft,14363,1851,Python,415,2018-06-01
+mit-deep-learning-book-pdf,janishar,14204,2909,Java,12,2017-04-07
+ivy,unifyai,14171,5461,Python,985,2021-01-19
+machine-learning-zoomcamp,DataTalksClub,13976,3098,Jupyter Notebook,3,2020-04-17
+handson-ml3,ageron,13968,5258,Jupyter Notebook,107,2022-02-19
+tvm,apache,13676,3958,Python,236,2016-10-12
+Ai-Learn,tangyudi,13275,2673,Unknown,20,2020-01-28
+deep-learning-drizzle,kmario23,12931,2988,HTML,5,2018-11-26
+machine-learning-interview,khangich,12789,2044,Unknown,9,2020-08-11
+python-machine-learning-book,rasbt,12640,4373,Jupyter Notebook,13,2015-08-07
+predictionio,apache,12518,1897,Scala,80,2013-01-25
+lime,marcotcr,12165,1847,JavaScript,133,2016-03-15
+cleanlab,cleanlab,11630,916,Python,121,2018-05-11
+dive-into-machine-learning,dive-into-machine-learning,11390,1866,Unknown,0,2015-02-22
+MLAlgorithms,rushter,11168,1768,Python,10,2016-10-05
+turicreate,apple,11160,1118,C++,522,2017-12-01
+amazon-sagemaker-examples,aws,10979,6961,Jupyter Notebook,849,2017-10-23
+A-Curated-List-of-ML-System-Design-Case-Studies,Engineer1999,10950,1681,Unknown,7,2024-05-18
+dolly,databrickslabs,10804,1140,Python,5,2023-03-24
+doccano,doccano,10753,1823,Python,395,2018-05-09
+mlcourse.ai,Yorko,10692,5697,Python,3,2017-02-27
+machine-learning-systems-design,chiphuyen,10538,1631,HTML,11,2019-11-24
+Machine-Learning,Jack-Cherish,10371,5065,Python,7,2017-03-25
+machine-learning-notes,roboticcam,10337,1825,Jupyter Notebook,28,2018-02-15
+3D-Machine-Learning,timzhang642,10191,1797,Unknown,21,2017-08-12
+tpot,EpistasisLab,10052,1562,Jupyter Notebook,312,2015-11-03
+sktime,sktime,9959,2301,Python,2402,2018-11-06
+Stock-Prediction-Models,huseinzol05,9482,3046,Jupyter Notebook,47,2017-12-18
+cog,replicate,9460,696,Go,70,2021-02-26
+golearn,sjwhitworth,9439,1165,Go,89,2013-12-26
+AIMLInterviews,alirezadir,9436,1661,Jupyter Notebook,11,2021-01-31
+machinelearning,dotnet,9349,1950,C#,1009,2018-05-03
+awesome-ml-for-cybersecurity,jivoi,9310,1940,Unknown,33,2016-12-20
+awesome-project-ideas,NirantK,9281,1292,Unknown,7,2017-08-19
+catboost,catboost,9072,1319,C++,712,2017-07-18
+machine_learning_examples,lazyprogrammer,8911,6403,Python,33,2014-07-31
+state-of-the-art-result-for-machine-learning-problems,RedditSota,8894,1293,Unknown,14,2017-11-09
+pattern,clips,8860,1558,Python,179,2011-05-03
+financial-machine-learning,firmai,8754,1410,Python,15,2019-03-21
+machinelearning,ljpzzz,8706,3687,Jupyter Notebook,17,2016-05-12
+vowpal_wabbit,VowpalWabbit,8705,1925,C++,1,2009-07-31
+MachineLearning_Python,lawlite19,8581,2515,Python,10,2016-10-17
+Machine-Learning-Collection,aladdinpersson,8489,2784,Python,118,2020-03-26
+approachingalmost,abhishekkrthakur,8374,1122,Unknown,54,2020-07-04
+introduction_to_ml_with_python,amueller,8152,4670,Jupyter Notebook,28,2016-05-29
+auto-sklearn,automl,8126,1323,Python,207,2015-07-02
+machine-learning-cheat-sheet,soulmachine,8043,1332,TeX,11,2013-05-09
+cortex,cortexlabs,8011,594,Go,132,2019-01-24
+machine-learning-roadmap,mrdbourke,7893,1168,Unknown,12,2020-07-09
+machine-learning-yearning-cn,deeplearning-ai,7844,1499,CSS,4,2018-06-19
+Machine-Learning-Specialization-Coursera,greyhatguy007,7799,3728,Jupyter Notebook,26,2022-06-16
+Machine-learning-learning-notes,Vay-keen,7761,1879,Unknown,28,2018-03-24
+awesome-youtubers,JoseDeFreitas,7738,498,Markdown,2,2020-08-25
+Learn_Machine_Learning_in_3_Months,llSourcell,7603,2310,Unknown,19,2018-03-02
+h2o-3,h2oai,7495,2025,Jupyter Notebook,2881,2014-03-03
+industry-machine-learning,firmai,7483,1249,Jupyter Notebook,3,2019-05-03
